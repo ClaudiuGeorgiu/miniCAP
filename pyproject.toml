@@ -20,7 +20,7 @@ dev = [
     "pytest-cov~=7.1",
     "pytest~=9.2",
     "ruff~=0.17",
-    "ty~=0.0",
+    "ty>=0,<2",
 ]
 
 [tool.pytest.ini_options]
